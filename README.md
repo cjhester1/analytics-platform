@@ -1,5 +1,5 @@
 ### Full-Stack Data Application
-
+sample changes
 This project is a full-stack application designed to ingest, analyze, and visualize basketball data. The application features a Python-based backend with FastAPI, a Next.js frontend, and a PostgreSQL database, all containerized with Docker.
 
 ## Features
